@@ -1,0 +1,1 @@
+nvQuickSite is a desktop installation app for DNN, the world's most popular ASP.NET-based CMS.  This app allows you to easily install DNN onto any environment that meets the minimum requirements for DNN to be installed.

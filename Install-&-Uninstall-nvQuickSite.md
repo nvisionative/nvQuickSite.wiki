@@ -6,19 +6,19 @@ Next, run the MSI file that you've downloaded.  (You may need to extract it from
 
 The first step is simple. Just click "Next."
 
-IMAGE
+![Installer: Step 1](http://www.willstrohl.com/nvQuickSite/nvq-installer-01.png)
 
 In this step, you have the option to choose where to install nvQuickSite. The only thing we'd recommend doing here is changing the installation to be installed for "Everyone" just in case you get a new machine and end up handing over your machine to a co-worker.
 
-IMAGE
+![Installer: Step 2](http://www.willstrohl.com/nvQuickSite/nvq-installer-02.png)
 
 There's nothing to do here. Just click "Next."
 
-IMAGE
+![Installer: Step 3](http://www.willstrohl.com/nvQuickSite/nvq-installer-03.png)
 
 If you blink, you might miss it - the installation is that small and fast.  Click the "Close" button to finish.  You're done!
 
-IMAGE
+![Installer: Step 4](http://www.willstrohl.com/nvQuickSite/nvq-installer-04.png)
 
 Once you install nvQuickSite, you'll find a desktop icon created for you, but feel free to add it to your start menu or taskbar as well.
 

@@ -29,7 +29,7 @@ If you forget to set these settings, you'll get a reminder to do so.
 
 ![Step 2: Enter information before proceeding](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-06.png)
 
-Oh, and don't worry. If you accidentally choose a location that already has files, the app won't wipe them out. You'll be warned first. You can't blame the app if you click OK here though.
+Oh, and don't worry. If you accidentally choose a location that already has files, the app won't wipe them out. You'll be warned first. You can't blame the app if you click "Yes" here though.
 
 ![Step 2: Files/Folders Exist Warning](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-06b.png)
 

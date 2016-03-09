@@ -1,4 +1,6 @@
-Installing and upgrading nvQuickSite is super-simple.  First, download the latest release from the [Releases page](https://github.com/nvisionative/nvQuickSite/releases).
+## Installation
+
+Installing nvQuickSite is super-simple.  First, download the latest release from the [Releases page](https://github.com/nvisionative/nvQuickSite/releases).
 
 Next, run the MSI file that you've downloaded.  (You may need to extract it from a zip file.) You'll be walked through a simple wizard, where you don't even need to make any decisions.  If you choose to cancel at any time, you can rest easy knowing that any changes to your system will get rolled back.
 
@@ -20,6 +22,6 @@ IMAGE
 
 Once you install nvQuickSite, you'll find a desktop icon created for you, but feel free to add it to your start menu or taskbar as well.
 
-### Uninstall
+## Uninstall
 
 If you want to uninstall nvQuickSite, we've made that super simple too.  Just go to your Control Panel and uninstall this app like you would any other program.  It will remove everything very cleanly.

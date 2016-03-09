@@ -7,3 +7,4 @@
 ## Appendix
 
 * [Minimum System Requirements](https://github.com/nvisionative/nvQuickSite/wiki/Minimum-System-Requirements)
+* [Footer Buttons](https://github.com/nvisionative/nvQuickSite/wiki/nvQuickSite-Footers)

@@ -8,3 +8,4 @@
 
 * [Minimum System Requirements](https://github.com/nvisionative/nvQuickSite/wiki/Minimum-System-Requirements)
 * [Footer Buttons](https://github.com/nvisionative/nvQuickSite/wiki/nvQuickSite-Footers)
+* [Message: Windows Protected Your PC](https://github.com/nvisionative/nvQuickSite/wiki/Message:-Windows-Protected-Your-PC)

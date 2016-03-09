@@ -9,13 +9,13 @@ If you want to download a package, simply choose the desired version of DNN, the
 
 Alternatively, you can just choose the local install package using the ellipsis button.  
 
-![Install Package Info](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-01.png)
+![Step 1: Install Package Info](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-01.png)
 
 ## Step 2: Site Info
 
 In this step, we'll define how the site gets configured with IIS and where in your folders the site will be installed.
 
-![Install Package Info](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-05.png)
+![Step 2: Site Info](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-05.png)
 
 The **Site Name (URL)** is any domain or URL you want the site to respond to, such as dnndev.me or localhost.dev.  If you want your site to respond to http://dnndev.me, simply enter dnndev.me into the Site Name (URL) field.  Don't worry about what you put in here. The domain name you specify here will be added to your HOSTS file.
 
@@ -27,13 +27,17 @@ The **Location** is where you'd like for the website files to "live" in your sys
 
 If you forget to set these settings, you'll get a reminder to do so.
 
-![Install Package Info](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-06.png)
+![Step 2: Enter information before proceeding](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-06.png)
+
+Oh, and don't worry. If you accidentally choose a location that already has files, the app won't wipe them out. You'll be warned first. You can't blame the app if you click OK here though.
+
+![Step 2: Files/Folders Exist Warning](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-06b.png)
 
 ## Step 3: Database Info
 
 This step allows you to specify your data source. 
 
-![Install Package Info](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-07.png)
+![Step 3: Database Info](http://www.willstrohl.com/nvQuickSite/nvq-install-dnn-07.png)
 
 The **Database Server Name** should be the fully qualified name, or the IP address of where the website should look to install the DNN database.  In most cases, this should be left as-is.  However, you might need to add an instance name.  For example, if you have a default instance of SQL Server 2012, it would remain *(local)*.  If you have SQL Server 2014 installed on the same machine, you might be using an instance name, such as *(local)\MSSQL2014*.  
 

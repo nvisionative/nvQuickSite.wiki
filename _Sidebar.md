@@ -9,3 +9,4 @@
 * [Minimum System Requirements](https://github.com/nvisionative/nvQuickSite/wiki/Minimum-System-Requirements)
 * [Footer Buttons](https://github.com/nvisionative/nvQuickSite/wiki/nvQuickSite-Footers)
 * [Message: Windows Protected Your PC](https://github.com/nvisionative/nvQuickSite/wiki/Message:-Windows-Protected-Your-PC)
+* [Error: Attempted to Perform an Unauthorized Operation](https://github.com/nvisionative/nvQuickSite/wiki/Error:--Attempted-to-Perform-an-Unauthorized-Operation)

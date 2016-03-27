@@ -3,13 +3,15 @@
 * Windows 7 
 * Windows 8 
 * Windows 8.1
-* Windows 2008 
-* Windows 2008 R2 
-* Windows 2012 
-* Windows 2012 R2 
+* Windows 10
+* Windows Server 2008 
+* Windows Server 2008 R2 
+* Windows Server 2012 
+* Windows Server 2012 R2 
+* Windows Server 2016
 
 **Web Server**
-* Microsoft IIS 7.0, 7.5, 8.0, 8.5 
+* Microsoft IIS 7.0, 7.5, 8.0, 8.5, 10.0 
 
 **Database Server**
 * Microsoft SQL Server 2008 

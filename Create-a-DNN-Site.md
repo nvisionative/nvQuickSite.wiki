@@ -3,13 +3,13 @@ You'll never believe how quick and easy it is for you to install a DNN site now!
 First, open nvQuickSite.  You'll be presented with a first step.  
 
 ## Step 1: Install Package Info
-Here, you can choose to select an existing DNN installation package from somewhere on your computer, or download a package if you don't already have one ready.  
+Here, you can choose to select an existing DNN installation package from somewhere on your computer, or download a package if you don't already have one ready.  Simply choose the installation package you desire, then click Next.
 
-If you want to download a package, simply choose the desired version of DNN, then click the arrow button to begin the download. Once the download completes, the package will automatically be made available in the Local Install Package location below.
+![Step 1: Install Package Info](http://willstrohl.com/nvQuickSite/01.01.00/nvquicksite-step-01-01.png)
 
-Alternatively, you can just choose the local install package using the ellipsis button.  
+If necessary, your download will now begin, and once it's done, you'll be automatically forwarded to the next step.
 
-![Step 1: Install Package Info](http://www.nvquicksite.com/Portals/0/nvq-install-dnn-01.png)
+![Step 1: Install Package Download](http://willstrohl.com/nvQuickSite/01.01.00/nvquicksite-step-01-02.png)
 
 ## Step 2: Site Info
 

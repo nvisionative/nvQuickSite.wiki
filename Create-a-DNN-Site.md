@@ -15,15 +15,17 @@ If necessary, your download will now begin, and once it's done, you'll be automa
 
 In this step, we'll define how the site gets configured with IIS and where in your folders the site will be installed.
 
-![Step 2: Site Info](http://www.nvquicksite.com/Portals/0/nvq-install-dnn-05.png)
+![Step 2: Site Info](http://willstrohl.com/nvQuickSite/01.01.00/nvquicksite-step-02-01.png)
 
-The **Site Name (URL)** is any domain or URL you want the site to respond to, such as dnndev.me or localhost.dev.  If you want your site to respond to http://dnndev.me, simply enter dnndev.me into the Site Name (URL) field.  Don't worry about what you put in here. The domain name you specify here will be added to your HOSTS file.
+The **Site Name (URL)** is any domain or URL you want the site to respond to, such as dnndev.me or localhost.dev.  Don't worry about what you put in here. The domain name you specify here will be added to your HOSTS file.  You'll need to specify both a subdomain and primary domain.
 
 **Site Specific AppPool** will create an application pool that is not shared by any other sites in IIS.  If you uncheck this setting, the site will be added to your default application pool.
 
 It's very possible that you might be replacing an existing site that you've installed in the past. If this is the case, keep the **Delete Site in IIS** checkbox checked to replace the site definition.
 
-The **Location** is where you'd like for the website files to "live" in your system. For example, you might have a folder in the root of your system with the path of C:\\Websites\ where you put all of your sites you develop.  Choose your desired location using this setting. If you choose a location that already has files and folder in it, those files and folders will attempt to be deleted.
+The **Install Base Folder** is where you'd like for the website files to "live" in your system. For example, you might have a folder in the root of your system with the path of C:\Websites\ where you put all of your sites you develop.  Choose your desired location using this setting. If you choose a location that already has files and folder in it, those files and folders will attempt to be deleted.
+
+The **Install Sub Folder** is often the name of the site again.  This allows you to install multiple sites in the same working location or area on your computer.  A great example of why this might be useful is when you're spinning up multiple sites for the same project.
 
 If you forget to set these settings, you'll get a reminder to do so.
 

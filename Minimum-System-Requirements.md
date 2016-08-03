@@ -21,7 +21,8 @@
 * Microsoft SQL Server 2012 
 * Microsoft SQL Server 2012 Express 
 * Microsoft SQL Server 2014 
-* Microsoft SQL Server Azure 
+* Microsoft SQL Server 2016
+* Microsoft SQL Server Azure
 
 **.NET Framework**
 * 4.0\* 

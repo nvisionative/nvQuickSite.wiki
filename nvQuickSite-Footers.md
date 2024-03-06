@@ -1,6 +1,6 @@
 The footer of the nvQuickSite app has a few useful links meant to make your life easier.
 
-![nvQuickSite Footer Links](http://www.nvquicksite.com/Portals/0/nvq-footer-01.png)
+![nvQuickSite Footer Links](https://www.nvquicksite.com/Portals/0/adam/Basic%20Content/WuVYg-ceUEOcJuXoyKOXsA/Image/nvq-footer-01.png)
 
 ## QuickStart Guide
 
